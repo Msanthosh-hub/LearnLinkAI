@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+venv311/
+__pycache__/
+*.py[cod]
+*.so
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# AI models and caches
+.cache/
+huggingface/
+models/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

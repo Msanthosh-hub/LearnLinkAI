@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', 'Noto Sans Devanagari', sans-serif;
+
+  --background: #FBF7ED;
+  --surface: #FFFDF7;
+  --primary: #B94720;
+  --green: #28633F;
+  --cream: #F4E9D5;
+  --text: #38291F;
+  --muted: #817568;
+  --border: #E6DDCE;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: 'DM Sans', 'Noto Sans Devanagari', sans-serif;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

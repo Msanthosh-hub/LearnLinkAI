@@ -1,0 +1,290 @@
+.reports-page {
+  padding-bottom: 40px;
+}
+
+.reports-subtitle {
+  color: #817568;
+  margin-top: 8px;
+  margin-bottom: 28px;
+}
+
+.reports-selector {
+  background: #fffdf7;
+  border: 1px solid #e6ddce;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.reports-selector label {
+  display: block;
+  color: #38291f;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.reports-selector select {
+  min-width: 260px;
+  padding: 11px 14px;
+  border: 1px solid #e6ddce;
+  border-radius: 8px;
+  background: #fbf7ed;
+  color: #38291f;
+  font-size: 14px;
+}
+
+.reports-student-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #28633f;
+  font-weight: 600;
+  padding: 10px 14px;
+  background: #eef4e9;
+  border-radius: 8px;
+}
+
+.reports-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.report-card {
+  background: #fffdf7;
+  border: 1px solid #e6ddce;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.report-card svg {
+  color: #b94720;
+  margin-bottom: 14px;
+}
+
+.report-card span {
+  display: block;
+  color: #817568;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.report-card h2 {
+  color: #38291f;
+  font-size: 28px;
+  margin: 0;
+}
+
+.reports-section {
+  margin-top: 30px;
+}
+
+.reports-section > h2 {
+  color: #38291f;
+  font-size: 20px;
+  margin-bottom: 17px;
+}
+
+.subject-progress-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.subject-progress-card,
+.lesson-report-card {
+  background: #fffdf7;
+  border: 1px solid #e6ddce;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.progress-heading,
+.lesson-report-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.progress-heading h3,
+.lesson-report-heading h3 {
+  color: #38291f;
+  font-size: 16px;
+  margin: 0;
+}
+
+.progress-heading strong,
+.lesson-report-heading strong {
+  color: #28633f;
+  font-size: 17px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #f4e9d5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #28633f;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.subject-progress-card p,
+.lesson-report-count {
+  color: #817568;
+  font-size: 13px;
+  margin-top: 11px;
+}
+
+.lesson-report-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lesson-report-heading {
+  align-items: flex-start;
+}
+
+.lesson-report-heading p {
+  color: #817568;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.reports-empty {
+  background: #fffdf7;
+  border: 1px solid #e6ddce;
+  border-radius: 14px;
+  padding: 45px 20px;
+  text-align: center;
+  color: #817568;
+  margin-top: 25px;
+}
+
+.reports-empty svg {
+  color: #b94720;
+  margin-bottom: 12px;
+}
+
+.reports-empty h3 {
+  color: #38291f;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 1000px) {
+  .reports-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .reports-summary,
+  .subject-progress-grid,
+  .lesson-report-list {
+    grid-template-columns: 1fr;
+  }
+
+  .reports-selector select {
+    width: 100%;
+    min-width: 0;
+  }
+}
+/* Student-wise Performance Table */
+
+.class-performance {
+  background: #fffdf7;
+  border: 1px solid #e6ddce;
+  border-radius: 14px;
+  padding: 22px;
+  margin-top: 20px;
+}
+
+.class-performance h3 {
+  color: #38291f;
+  font-size: 18px;
+  margin: 0 0 20px;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.performance-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.performance-table th {
+  background: #f4e9d5;
+  color: #38291f;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.performance-table td {
+  color: #38291f;
+  font-size: 14px;
+  padding: 15px 14px;
+  border-bottom: 1px solid #e6ddce;
+}
+
+.performance-table tbody tr:hover {
+  background: #fbf7ed;
+}
+
+.progress-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 140px;
+}
+
+.progress-cell .progress-track {
+  flex: 1;
+  min-width: 70px;
+}
+
+.progress-cell span {
+  color: #28633f;
+  font-weight: 600;
+  font-size: 13px;
+}
+.export-report-btn {
+  background: #b94720;
+  color: #fffdf7;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: background 0.2s ease;
+}
+
+.export-report-btn:hover {
+  background: #963719;
+}
+
+.export-report-btn:disabled {
+  background: #c9b9a8;
+  cursor: not-allowed;
+}
